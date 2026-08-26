@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Large submission archives
+*.zip
+*.pdf
+
+# MATLAB auto-generated
+*.asv
+*.m~
+
+# Lab reference/course materials (PDFs excluded above)
