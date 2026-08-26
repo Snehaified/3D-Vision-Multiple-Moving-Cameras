@@ -10,6 +10,9 @@ Estimates the **intrinsic parameters** of a camera using:
 - Custom pattern calibration
 - Outputs: intrinsic matrix `A`, saved to `section1_results.mat`
 
+  <img width="976" height="662" alt="image" src="https://github.com/user-attachments/assets/5c6a1dcd-c082-442c-bd10-e91f6c31a117" />
+
+
 Key scripts:
 - `Chaudhary_Sneha_1.m` — main calibration script
 - `homography_solve_vmmc.m`, `homography_refine_vmmc.m` — homography estimation and refinement
