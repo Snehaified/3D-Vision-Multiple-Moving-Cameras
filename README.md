@@ -33,6 +33,8 @@ Full **projective reconstruction** pipeline:
 4. Refined fundamental matrix from optimised projection matrices
 5. Metric upgrade via Essential matrix + known intrinsics
 6. Triangulation and sparse 3D point cloud
+7. 
+<img width="648" height="640" alt="image" src="https://github.com/user-attachments/assets/81935679-ed2c-4de2-9566-4c4e68fc3600" />
 
 ## Dependencies
 
